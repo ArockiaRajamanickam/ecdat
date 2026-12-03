@@ -6,7 +6,7 @@ uses the same AST-lite machinery as the Go detector: the tokenizer in
 literal first, so an identifier can never match inside a comment or a string,
 and call sites are then read with balanced-paren argument splitting.
 
-NTRO's own dataset hint names OpenSSL, which is C, so this closes the language
+Most real-world estates lean on OpenSSL, which is C, so this closes the language
 gap the problem statement points at.
 
 Covered surfaces

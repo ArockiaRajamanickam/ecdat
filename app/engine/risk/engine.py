@@ -72,7 +72,7 @@ Anything missing falls back to :data:`DEFAULT_POLICY`, so the engine runs with
 
 .. code-block:: yaml
 
-    name: "NTRO baseline"
+    name: "ECDAT baseline"
     z_year: 2035          # NIST IR 8547: classical PKC disallowed after 2035
     y_years: 5            # how long our migration takes
     defaults:
@@ -153,7 +153,7 @@ URGENCY_FLOOR = 0.7
 _SEVERITY_ORDER = [Severity.CRITICAL, Severity.HIGH, Severity.MEDIUM, Severity.LOW, Severity.NONE]
 
 # --------------------------------------------------------------------------
-# Default policy (NTRO / CNSA 2.0 flavoured, deliberately conservative)
+# Default policy (CNSA 2.0 flavoured, deliberately conservative)
 # --------------------------------------------------------------------------
 DEFAULT_POLICY: dict[str, Any] = {
     "name": "ECDAT baseline (NIST IR 8547 / CNSA 2.0 aligned)",

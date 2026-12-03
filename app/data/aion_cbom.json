@@ -50,7 +50,7 @@
    },
    {
     "name": "ecdat:scan:policy",
-    "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+    "value": "ECDAT baseline policy"
    },
    {
     "name": "ecdat:scan:artefacts",
@@ -166,7 +166,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -323,7 +323,7 @@
      "certs"
     ],
     "policyRule": "data_class=credential",
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "RFC 8032; NIST FIPS 186-5 (digital signature standard, 2023); Shor 1994/1997, polynomial-time factoring and discrete log"
    }
   },
@@ -393,7 +393,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -543,7 +543,7 @@
      "source_js"
     ],
     "policyRule": "data_class=default",
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "RFC 8032; NIST FIPS 186-5 (digital signature standard, 2023); Shor 1994/1997, polynomial-time factoring and discrete log"
    }
   },
@@ -612,7 +612,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -825,7 +825,7 @@
      "source_js"
     ],
     "policyRule": "data_class=default",
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "RFC 7748; Shor 1994/1997, polynomial-time factoring and discrete log"
    }
   },
@@ -894,7 +894,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -1110,7 +1110,7 @@
      "source_js"
     ],
     "policyRule": "data_class=default",
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "FIPS 180-4; Grover 1996, quadratic speed-up for unstructured search; NSA CNSA 2.0 suite (2022, FAQ updated 2024)"
    }
   },
@@ -1177,7 +1177,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -1302,7 +1302,7 @@
      "source_js"
     ],
     "policyRule": "data_class=default",
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "no KB entry; verdict withheld"
    }
   },
@@ -1374,7 +1374,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -1506,7 +1506,7 @@
      "certs"
     ],
     "policyRule": "data_class=default",
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "no KB entry; verdict withheld"
    }
   },
@@ -1559,7 +1559,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -1677,7 +1677,7 @@
      "deps"
     ],
     "policyRule": "data_class=default",
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "no KB entry; verdict withheld"
    }
   },
@@ -1743,7 +1743,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -1924,7 +1924,7 @@
      "source_js"
     ],
     "policyRule": "data_class=default",
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "RFC 7914"
    }
   },
@@ -1990,7 +1990,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -2143,7 +2143,7 @@
      "source_js"
     ],
     "policyRule": "data_class=public",
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "RFC 5869"
    }
   },
@@ -2215,7 +2215,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -2431,7 +2431,7 @@
      "source_js"
     ],
     "policyRule": "data_class=default",
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "FIPS 197; Grover 1996, quadratic speed-up for unstructured search; NSA CNSA 2.0 suite (2022, FAQ updated 2024)"
    }
   },
@@ -2498,7 +2498,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -2665,7 +2665,7 @@
      "source_js"
     ],
     "policyRule": "data_class=default",
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "NIST SP 800-132; OWASP Password Storage Cheat Sheet"
    }
   },
@@ -2732,7 +2732,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -2850,7 +2850,7 @@
      "source_js"
     ],
     "policyRule": "data_class=default",
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "FIPS 198-1; Bellare 2006; Grover 1996, quadratic speed-up for unstructured search"
    }
   },
@@ -2918,7 +2918,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -3561,7 +3561,7 @@
      "source_js"
     ],
     "policyRule": "data_class=default",
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "NIST FIPS 203 (ML-KEM, Aug 2024)"
    }
   },
@@ -3632,7 +3632,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -3904,7 +3904,7 @@
      "source_js"
     ],
     "policyRule": "data_class=default",
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "NIST FIPS 204 (ML-DSA, Aug 2024)"
    }
   },
@@ -3956,7 +3956,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -4102,7 +4102,7 @@
      "source_js"
     ],
     "policyRule": "data_class=default",
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "NIST FIPS 204 (ML-DSA, Aug 2024)"
    }
   },
@@ -4170,7 +4170,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -4309,7 +4309,7 @@
      "source_js"
     ],
     "policyRule": "data_class=default",
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "NIST SP 800-208; RFC 8554"
    }
   },
@@ -4361,7 +4361,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -4486,7 +4486,7 @@
      "source_js"
     ],
     "policyRule": "data_class=default",
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "NIST FIPS 203 (ML-KEM, Aug 2024)"
    }
   }

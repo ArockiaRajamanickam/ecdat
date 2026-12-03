@@ -50,7 +50,7 @@
    },
    {
     "name": "ecdat:scan:policy",
-    "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+    "value": "ECDAT baseline policy"
    },
    {
     "name": "ecdat:scan:artefacts",
@@ -172,7 +172,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -370,7 +370,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "FIPS 180-4; Grover 1996, quadratic speed-up for unstructured search; NSA CNSA 2.0 suite (2022, FAQ updated 2024)"
    }
   },
@@ -435,7 +435,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -619,7 +619,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "FIPS 180-4; Grover 1996, quadratic speed-up for unstructured search; NSA CNSA 2.0 suite (2022, FAQ updated 2024)"
    }
   },
@@ -684,7 +684,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -833,7 +833,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "FIPS 202; Grover 1996, quadratic speed-up for unstructured search"
    }
   },
@@ -898,7 +898,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -1047,7 +1047,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "FIPS 202; Grover 1996, quadratic speed-up for unstructured search"
    }
   },
@@ -1112,7 +1112,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -1247,7 +1247,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "FIPS 197; Grover 1996, quadratic speed-up for unstructured search; NSA CNSA 2.0 suite (2022, FAQ updated 2024)"
    }
   },
@@ -1309,7 +1309,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -1444,7 +1444,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "FIPS 198-1; Bellare 2006; Grover 1996, quadratic speed-up for unstructured search"
    }
   },
@@ -1508,7 +1508,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -2007,7 +2007,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "NIST FIPS 204 (ML-DSA, Aug 2024)"
    }
   },
@@ -2071,7 +2071,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -2409,7 +2409,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "NIST FIPS 203 (ML-KEM, Aug 2024)"
    }
   },
@@ -2471,7 +2471,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -2592,7 +2592,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "no KB entry; verdict withheld"
    }
   },
@@ -2657,7 +2657,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -2890,7 +2890,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "FIPS 180-4; Grover 1996, quadratic speed-up for unstructured search; NSA CNSA 2.0 suite (2022, FAQ updated 2024)"
    }
   },
@@ -2955,7 +2955,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -3153,7 +3153,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "FIPS 180-4; Grover 1996, quadratic speed-up for unstructured search; NSA CNSA 2.0 suite (2022, FAQ updated 2024)"
    }
   },
@@ -3220,7 +3220,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -3411,7 +3411,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "FIPS 197; Grover 1996, quadratic speed-up for unstructured search; NSA CNSA 2.0 suite (2022, FAQ updated 2024)"
    }
   },
@@ -3476,7 +3476,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -3639,7 +3639,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "FIPS 202; Grover 1996, quadratic speed-up for unstructured search"
    }
   },
@@ -3704,7 +3704,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -3853,7 +3853,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "FIPS 202; Grover 1996, quadratic speed-up for unstructured search"
    }
   },
@@ -3909,7 +3909,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -4037,7 +4037,7 @@
     "detectors": [
      "certs"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "FIPS 180-4; Grover 1996, quadratic speed-up for unstructured search; NSA CNSA 2.0 suite (2022, FAQ updated 2024)"
    }
   },
@@ -4104,7 +4104,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -4435,7 +4435,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "RFC 8032; NIST FIPS 186-5 (digital signature standard, 2023); Shor 1994/1997, polynomial-time factoring and discrete log"
    }
   },
@@ -4502,7 +4502,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -4735,7 +4735,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "RFC 8032; NIST FIPS 186-5 (digital signature standard, 2023)"
    }
   },
@@ -4801,7 +4801,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -4999,7 +4999,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "RFC 7748; Shor 1994/1997, polynomial-time factoring and discrete log"
    }
   },
@@ -5065,7 +5065,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -5263,7 +5263,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "RFC 7748; Shor 1994/1997, polynomial-time factoring and discrete log"
    }
   },
@@ -5332,7 +5332,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -5481,7 +5481,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "Shor 1994/1997, polynomial-time factoring and discrete log; NIST FIPS 186-5 (digital signature standard, 2023)"
    }
   },
@@ -5551,7 +5551,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -5693,7 +5693,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "Shor 1994/1997, polynomial-time factoring and discrete log; NIST IR 8547 ipd (transition to PQC standards: deprecate 2030, disallow 2035)"
    }
   },
@@ -5762,7 +5762,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -5897,7 +5897,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "Shor 1994/1997, polynomial-time factoring and discrete log; NIST FIPS 186-5 (digital signature standard, 2023)"
    }
   },
@@ -5966,7 +5966,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -6101,7 +6101,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "Shor 1994/1997, polynomial-time factoring and discrete log; NIST FIPS 186-5 (digital signature standard, 2023)"
    }
   },
@@ -6170,7 +6170,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -6305,7 +6305,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "Shor 1994/1997, polynomial-time factoring and discrete log; NIST FIPS 186-5 (digital signature standard, 2023)"
    }
   },
@@ -6362,7 +6362,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -6490,7 +6490,7 @@
     "detectors": [
      "certs"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "Shor 1994/1997, polynomial-time factoring and discrete log; NIST FIPS 186-5 (digital signature standard, 2023)"
    }
   },
@@ -6547,7 +6547,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -6668,7 +6668,7 @@
     "detectors": [
      "certs"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "Shor 1994/1997, polynomial-time factoring and discrete log; NIST IR 8547 ipd (transition to PQC standards: deprecate 2030, disallow 2035)"
    }
   },
@@ -6733,7 +6733,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -6954,7 +6954,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "SHAttered, Stevens et al. CWI/Google 2017 (SHA-1 collision); Leurent & Peyrin 2020 (SHA-1 chosen-prefix collision); NIST SP 800-131A r2 (transitioning cryptographic algorithms, 2019)",
     "fixPatch": "--- a/cryptography/x509/extensions.py\n+++ b/cryptography/x509/extensions.py\n@@ -69,7 +69,7 @@\n         )\n         data = asn1.parse_spki_for_data(serialized)\n \n-    return hashlib.sha1(data).digest()\n+    return hashlib.sha256(data).digest()\n \n \n def _make_sequence_methods(field_name: str):\n"
    }
@@ -7020,7 +7020,7 @@
     },
     {
      "name": "ecdat:policy:name",
-     "value": "ECDAT baseline policy (NTRO / SIH 2026)"
+     "value": "ECDAT baseline policy"
     },
     {
      "name": "ecdat:kb:citation",
@@ -7167,7 +7167,7 @@
     "detectors": [
      "source_python"
     ],
-    "policyName": "ECDAT baseline policy (NTRO / SIH 2026)",
+    "policyName": "ECDAT baseline policy",
     "kbCitation": "Wang & Yu 2005; Sotirov et al. 2008 (rogue CA via MD5); RFC 6151"
    }
   }

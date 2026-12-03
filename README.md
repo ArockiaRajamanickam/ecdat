@@ -4,8 +4,6 @@ Finds every use of cryptography in a codebase, classifies what a quantum compute
 will break, ranks it by urgency, and prescribes the exact NIST post-quantum
 replacement. Emits a CycloneDX CBOM and SARIF. Runs entirely offline.
 
-**Smart India Hackathon 2026 · Problem Statement SIH26164 (NTRO) · Team WEB Shooters**
-
 ```
 sources ──┐
 certs ────┤
@@ -57,7 +55,7 @@ air-gapped with nothing leaving the machine.
 
 ## Credits
 
-Built by **Team WEB Shooters**. The engine architecture — the asset model with
+Built by **Arockia Rajamanickam**. The engine architecture — the asset model with
 provenance, policy-driven risk, and the CI gate — was shaped by a parallel
 implementation by **richa**, merged into this codebase.
 

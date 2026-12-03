@@ -46,7 +46,7 @@
 # =============================================================================
 
 version: 1
-name: "ECDAT baseline policy (NTRO / SIH 2026)"
+name: "ECDAT baseline policy"
 description: "Conservative harvest-now-decrypt-later posture for Indian critical infrastructure."
 
 # Set to false in a site policy to ignore everything below and start clean.

@@ -1,6 +1,6 @@
 """Executive Markdown report for an ECDAT scan.
 
-``to_markdown(scan_result, policy)`` produces a report an NTRO reviewer can read
+``to_markdown(scan_result, policy)`` produces a report a security reviewer can read
 top-to-bottom in two minutes:
 
 1. a header with the target, scan facts and the active policy;
