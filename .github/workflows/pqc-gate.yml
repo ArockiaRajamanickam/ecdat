@@ -30,6 +30,7 @@ jobs:
         id: gate
         run: |
           python app/engine/cli.py ci . \
+            --policy ecdat-policy.yaml \
             --fail-on critical \
             --cbom ecdat-cbom.json \
             --sarif ecdat.sarif \

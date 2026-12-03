@@ -1,0 +1,25 @@
+# Repository policy for ECDAT's own CI gate.
+# It inherits the built-in baseline policy and only adds the waivers below.
+#
+# ECDAT is a cryptography scanner, so its certificate detector must name the
+# public-key types it recognises (Ed25519, Ed448, X25519, X448). Those lines
+# classify keys found in other people's certificates; ECDAT itself never uses
+# these algorithms to protect anything. The waivers are matched to that one
+# file and those exact names, so any real new use elsewhere still fails the gate.
+waivers:
+  - name: Ed25519
+    file: app/engine/detectors/certs.py
+    reason: Detector lookup table in the certificate scanner; classifies keys, does not use them.
+    expires: 2027-12-31
+  - name: Ed448
+    file: app/engine/detectors/certs.py
+    reason: Detector lookup table in the certificate scanner; classifies keys, does not use them.
+    expires: 2027-12-31
+  - name: X25519
+    file: app/engine/detectors/certs.py
+    reason: Detector lookup table in the certificate scanner; classifies keys, does not use them.
+    expires: 2027-12-31
+  - name: X448
+    file: app/engine/detectors/certs.py
+    reason: Detector lookup table in the certificate scanner; classifies keys, does not use them.
+    expires: 2027-12-31
